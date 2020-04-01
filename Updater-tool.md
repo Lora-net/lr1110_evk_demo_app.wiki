@@ -20,7 +20,7 @@ As soon as the binary is downloaded, the update process begins.
 The user can get information about the update status through the following interfaces:
 
 * LEDs: an orange LED is on during the update and a green LED indicates that the update is successful (or a red LED if something went wrong)
-* COM port: if there is a terminal connected to the COM port exposed by the NUCLEO board, information
+* COM port: if there is a terminal connected to the COM port exposed by the NUCLEO board, information can be read
 * Touchscreen (if connected): the status is displayed on the screen
 
 ## Binaries
