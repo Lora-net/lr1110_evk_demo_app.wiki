@@ -20,9 +20,9 @@ As soon as the binary is downloaded, the update process begins.
 The user can get information about the update status through the following interfaces:
 
 * LEDs: an orange LED is on during the update and a green LED indicates that the update is successful (or a red LED if something went wrong)
-* COM port: if there is a terminal connected to the COM port exposed by the NUCLEO board, information can be read
+* COM port: if there is a terminal connected to the COM port exposed by the NUCLEO board, information can be read (bitrate set to 921600 bps)
 * Touchscreen (if connected): the status is displayed on the screen
 
 ## Binaries
 
-* [Update to firmware 0x0302](files/updater-tool/lr1110_updater_tool_v1.0.0_fw0302.zip "Update to firmware 0x0302")
+* [Update to firmware 0x0302](files/updater-tool/lr1110_updater_tool_v1.0.0_trx_0x0302.zip "Update to firmware 0x0302")
