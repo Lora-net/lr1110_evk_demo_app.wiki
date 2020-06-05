@@ -25,4 +25,5 @@ The user can get information about the update status through the following inter
 
 ## Binaries
 
+* [Update to firmware 0x0303](files/updater-tool/lr1110_updater_tool_v1.0.0_trx_0x0303.zip "Update to firmware 0x0303")
 * [Update to firmware 0x0302](files/updater-tool/lr1110_updater_tool_v1.0.0_trx_0x0302.zip "Update to firmware 0x0302")
