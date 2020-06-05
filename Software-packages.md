@@ -2,7 +2,7 @@
 
 ## v1.3.0
 
-[Software package v1.2.0](files/software-packages/lr1110_evk_v1.3.0.zip "ALT TEXT")
+[Software package v1.3.0](files/software-packages/lr1110_evk_v1.3.0.zip "ALT TEXT")
 
 ## v1.2.0
 
