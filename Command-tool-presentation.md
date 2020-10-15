@@ -13,7 +13,7 @@ You will also need a computer running a terminal application through **serial po
 To start using the application, please follow the steps described below:
 
 1. Connect the Nucleo board to the computer through USB cable
-1. If not yet done, drag and drop the binary file on the Nucleo board (available [here](https://gitlab.semtech.com/pre-release/lora-basics-modem-e/lora-basics-modem-e-evk-demo-application/-/wikis/Command-tool-Presentation#binaries))
+1. If not yet done, drag and drop the binary file on the Nucleo board
 1. Start your terminal application on the computer, for serial communication with baud rate configured to 115200 bps
 
 At this point, if you press the reset button of the Nucleo board, you will see the welcome message:
@@ -33,12 +33,12 @@ And you can start enter commands.
 
 The following pages might be of interest to go one step further:
 
-* Tips to use the tool are available 
-* Several sequences are described 
-* Integration with Node-RED application server is available
+* Tips to use the tool are [available here](https://github.com/Lora-net/lr1110_evk_demo_app/wiki/Command-tool---Basic-usage)
+* Several sequences are [described here](https://github.com/Lora-net/lr1110_evk_demo_app/wiki/Command-tool---Sequences)
+* Integration with Node-RED application server is [available here](https://github.com/Lora-net/lr1110_evk_demo_app/wiki/Command-tool---Node-RED-application-server-example)
 
 ## Binaries
 
 | Version | File |
 | ------ | ------ |
-| 1.0.0 |  |
+| 1.0.0 | [Command tool v1.0.0](files/command-tool/lr1110_modem_command_tool_v1.0.0.bin "Command tool v1.0.0") |

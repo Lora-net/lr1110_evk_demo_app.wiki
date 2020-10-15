@@ -6,7 +6,7 @@
 - You can create alias to simply commands, such as `alias 'toto= WifiPassiveScan B 0x421 beacon 20 10 110 complete'`.
 - You can find commands using command `find`, such as:
 
-```
+```bash
 >> find eui
 - GetChipEUI: Get the modem Chip EUI
 - GetJoinEUI: Get the modem Join EUI
@@ -17,7 +17,7 @@
 
 - To list all available commands:
 
-```
+```bash
 >> help
 - ...
 - ...
@@ -27,7 +27,7 @@
 
 Below shortcuts are available:
 
-```
+```bash
   Ctrl + a   Go to the beginning of the line (Home)
   Ctrl + e   Go to the End of the line (End)
   Ctrl + p   Previous command (Up arrow)
