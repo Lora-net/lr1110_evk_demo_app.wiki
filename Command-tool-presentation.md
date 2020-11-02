@@ -41,4 +41,25 @@ The following pages might be of interest to go one step further:
 
 | Version | File |
 | ------ | ------ |
+| 1.2.0 | [Command tool v1.2.0](files/command-tool/lr1110_modem_command_tool_v1.2.0.bin "Command tool v1.2.0") |
 | 1.0.0 | [Command tool v1.0.0](files/command-tool/lr1110_modem_command_tool_v1.0.0.bin "Command tool v1.0.0") |
+
+## Changelog
+
+### [v1.2.0] 2020-11-02
+
+#### Changed
+
+* Upgrade modem driver to v2.0.1
+* Add a warning in the `SetADRProfile` when calling it for custom profile
+* `GnssScanAutonomous` takes a new argument `search_mode`
+
+#### Fixed
+
+* SNR parsing for downlink
+
+### [v1.0.0] 2020-10-12
+
+#### Added
+
+* Commands LR1110 Modem
