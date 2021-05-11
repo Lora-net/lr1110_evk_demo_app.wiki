@@ -41,10 +41,46 @@ The following pages might be of interest to go one step further:
 
 | Version | File |
 | ------ | ------ |
+| 1.4.1 | [Command tool v1.4.1](files/command-tool/lr1110_modem_command_tool_v1.4.1.bin "Command tool v1.4.1") |
 | 1.2.0 | [Command tool v1.2.0](files/command-tool/lr1110_modem_command_tool_v1.2.0.bin "Command tool v1.2.0") |
 | 1.0.0 | [Command tool v1.0.0](files/command-tool/lr1110_modem_command_tool_v1.0.0.bin "Command tool v1.0.0") |
 
 ## Changelog
+
+### [v1.4.1] 2021-05-07
+
+#### Added
+
+* Acquisition mode `full_beacon` for program `WifiPassiveScan`
+* Program `WifiInterpretExtendedFullResults` that interpret Wi-Fi result types *Extended Full*
+* Program `WifiGenerateStreamFromExtendedFullResults` that generates TLV streams from Wi-Fi result types *Extended Full*
+* `GetConnectionTimeoutStatus`
+* `GetAvailableDatarate`
+* `GetNetworkType` and `SetNetworkType`
+* `GetNbTrans` and `SetNbTrans`
+* `EnableLbt` and `DisableLbt`
+* `GetStreamRedundancyRate` and `SetStreamRedundancyRate`
+* `Calibrate`
+* Add TLV stream generators from geolocation results:
+  * `WifiGenerateStreamFromBasicMacTypeChannelResults`
+  * `WifiGenerateStreamFromBasicCompleteResults`
+  * `GnssGenerateStreamFromNav`
+
+#### Changed
+
+* Upgrade LR1110 Modem-E driver to v3.0.0
+* Use the HAL layer compatible with driver Modem-E v1.1.7
+* `SystemReboot` checks the driver returned code
+* Modify `GetVersion` to print the functionality value
+
+#### Removed
+
+* `TestBusyLoop`
+* `TestWatchdog`
+* `WriteAuxreg32`
+* `ReadAuxreg32`
+* `EnableHardwareDebarker`
+* `DisableHardwareDebarker`
 
 ### [v1.2.0] 2020-11-02
 
