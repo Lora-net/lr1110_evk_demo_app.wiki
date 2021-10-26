@@ -1,7 +1,8 @@
 # Software packages
 
 | Version | File                                                                                                                   |
-| -----   | ---------------------------------------------------------------------------------------------------------------------- |
+| ------- | ---------------------------------------------------------------------------------------------------------------------- |
+| 3.2.0   | [Software package v3.2.0](files/software-packages/lr1110_evk_demo_app_v3.2.0.zip "LR1110 EVK demo application v3.2.0") |
 | 3.1.0   | [Software package v3.1.0](files/software-packages/lr1110_evk_demo_app_v3.1.0.zip "LR1110 EVK demo application v3.1.0") |
 | 3.0.1   | [Software package v3.0.1](files/software-packages/lr1110_evk_demo_app_v3.0.1.zip "LR1110 EVK demo application v3.0.1") |
 | 2.2.0   | [Software package v2.2.0](files/software-packages/lr1110_evk_demo_app_v2.2.0.zip "LR1110 EVK demo application v2.2.0") |
